@@ -7,7 +7,7 @@ Projekat koristi **UNSW-NB15** dataset za analizu mrežnog saobraćaja i detekci
 Skup podataka mora biti smješten u folder `data/` unutar projekta.
 
 ---
-Link za dataset:https://www.kaggle.com/datasets/manasi197/unsw-nb15-training-set 
+Link za dataset:[https://www.kaggle.com/datasets/manasi197/unsw-nb15-training-set ](https://www.kaggle.com/code/getanmolgupta01/unsw-nb15-cybersecurity-threat-detection-ann/input)
 
 ## Pokretanje projekta
 
