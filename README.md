@@ -7,6 +7,7 @@ Projekat koristi **UNSW-NB15** dataset za analizu mrežnog saobraćaja i detekci
 Skup podataka mora biti smješten u folder `data/` unutar projekta.
 
 ---
+Link za dataset:https://www.kaggle.com/datasets/manasi197/unsw-nb15-training-set 
 
 ## Pokretanje projekta
 
