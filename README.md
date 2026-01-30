@@ -17,32 +17,34 @@ Iz root foldera projekta:
 ```bash
 cd cyber-dashboard
 source venv/bin/activate
-2. Pokretanje backend analize
-Backend dio projekta vrši statističku analizu i ranu detekciju anomalija:
+## Pokretanje backend analize
+
+Backend dio projekta zadužen je za statističku analizu mrežnog saobraćaja i ranu detekciju anomalija.  
+Izvršavanjem ove faze vrši se obrada UNSW-NB15 skupa podataka i generišu se rezultati analize.
+
+```bash
 cd backend
 python3 analysis.py
-Rezultati analize se generišu u folderu outputs/.
-3. Pokretanje interaktivnog dashboarda
-Dashboard omogućava vizuelni prikaz anomalija i statističkih indikatora:
-cd ..
+
 streamlit run frontend/app.py
-Aplikacija se otvara u web browseru na adresi:
+
 http://localhost:8501
 Metodologija
-Rana detekcija anomalija zasniva se na:
-praćenju srednje vrijednosti mrežnog saobraćaja
-varijansi i standardne devijacije
-adaptivnom pragu definisanom kao:
+Rana detekcija anomalija zasniva se na statističkoj analizi mrežnog saobraćaja i praćenju:
+srednje vrijednosti (mean)
+varijanse i standardne devijacije (std)
+Adaptivni prag za detekciju anomalija definiše se kao:
 mean + k · std
-Cilj je identifikacija suptilnih odstupanja u ranim fazama sajber napada, prije njihove eskalacije.
-Tehnologije
+Cilj ovog pristupa je identifikacija suptilnih odstupanja u ranim fazama sajber napada, prije njihove eskalacije i pojave očiglednih simptoma napada.
+Korišćene tehnologije
 Python 3
 Pandas, NumPy
 Streamlit (frontend)
 UNSW-NB15 dataset
 HPC koncepti i paralelna obrada podataka
 Napomena
-Projekat je razvijen u akademske i istraživačke svrhe kao dio kursa Napredne baze podataka / Paralelno programiranje, sa ciljem demonstracije HPC pristupa u oblasti sajber bezbjednosti.
+Projekat je razvijen u akademske i istraživačke svrhe kao dio kurseva
+Napredne baze podataka i Paralelno programiranje, sa ciljem demonstracije primjene HPC pristupa u oblasti sajber bezbjednosti.
 Autor
 Studenti:
 Dijar Mujalović
